@@ -1,0 +1,18 @@
+# 统一换行符，避免 Windows 下 CRLF 污染
+* text=auto
+
+# 二进制文件：不做任何换行转换
+*.epru binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.docx binary
+*.xlsx binary
+
+# 文档用 LF
+*.md text eol=lf
+*.yml text eol=lf
+*.csv text eol=lf

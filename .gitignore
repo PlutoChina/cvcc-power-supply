@@ -1,0 +1,47 @@
+# 构建与临时产物
+build/
+out/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.axf
+*.uvguix.*
+*.uvoptx
+*.log
+
+# 立创EDA / KiCad 缓存
+*.bak
+*.history/
+project2.json.bak
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 大文件（用 Release 或网盘，不进主仓）
+*.mp4
+*.zip
+*.7z
+*.rar
+
+# 凭据（绝对不要提交）
+.env
+*.key
+*.pem
+*.p12
+**/credentials*
+**/secrets*
